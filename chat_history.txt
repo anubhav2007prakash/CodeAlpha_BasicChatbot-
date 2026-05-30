@@ -1,0 +1,15 @@
+You: hello
+PyBot: Hi!
+------------------------------
+You: how are you
+PyBot: I'm fine, thanks!
+------------------------------
+You: what is your name
+PyBot: My name is PyBot.
+------------------------------
+You: help
+PyBot: You can say: hello, hi, how are you, what is your name, joke, weather, time, or bye.
+------------------------------
+You: bye
+PyBot: Goodbye!
+------------------------------
